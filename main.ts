@@ -1115,6 +1115,13 @@ scene.setBackgroundImage(img`
 pause(1000)
 MainMenuIndexPg1()
 game.onUpdateInterval(500, function () {
-    MyMenuFunctionPg1()
-    MyMenuFunctionPg2()
+    if (myMenuPg3) {
+        MyMenuFunctionPg3()
+    }
+    if (myMenuPg2) {
+        MyMenuFunctionPg2()
+    }
+    if (myMenuPg1) {
+        MyMenuFunctionPg1()
+    }
 })
